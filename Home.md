@@ -1,4 +1,5 @@
 # backend覚書
+ * 基本的にFastAPIのポリシーに基づいて設計/実装を進める
  * データベースアクセス
   * SQLAlchemy ORM
    * Docker使用時はPostgreSQLへ接続
@@ -10,4 +11,4 @@
    * DBマイグレーションおよび更新管理を実施(Docker container構築時に最新状態へ更新)
  * API管理
   * Pydantic
-   * APIリクエスト構築のため使用
+   * データバリデーション、APIレスポンス構築のため使用
