@@ -25,10 +25,11 @@
     * [Depends](https://fastapi.tiangolo.com/tutorial/dependencies/)
   * Pydantic
     * データバリデーション、APIレスポンス構築のため使用
+      * (理想)backendコンテナの更新を感知して、Docker-compose上でAPIレスポンスを更新
+      * (現実)backend/app/api/*/*pyの更新後に、手作業で scripts/update_api.sh を実行してAPIレスポンスを更新
     * [pydantic-to-typescript](https://github.com/phillipdupuis/pydantic-to-typescript)
       * [json2ts](https://github.com/bcherny/json-schema-to-typescript)
       * [Validators](https://pydantic-docs.helpmanual.io/usage/validators/)
     * [SQLAlchemyとPydantic](https://zenn.dev/que9/scraps/270d0434c475b5)
-    * 
      
     
