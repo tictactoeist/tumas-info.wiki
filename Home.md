@@ -31,5 +31,24 @@
       * [json2ts](https://github.com/bcherny/json-schema-to-typescript)
       * [Validators](https://pydantic-docs.helpmanual.io/usage/validators/)
     * [SQLAlchemyとPydantic](https://zenn.dev/que9/scraps/270d0434c475b5)
-     
-    
+* API設計
+  * HTTPメソッド定義 [RFC 2616: Hypertext Transfer Protocol -- HTTP/1.1](https://www.rfc-editor.org/rfc/rfc2616#section-9)
+  * CRUD用
+    * 各公開リソースは少なくともCreate, Read, Update, Delete用のAPIを備える
+    * UIDによるリソース指定と、認証状態によって各操作の許可・不許可を判断
+    * Create = POST, Read = GET, Update = PUT, Delete = DELETE
+  * オペレーション用
+    * Backend内部の処理へアクセスするためのAPIはCRUD用インターフェースを備えていない場合もある
+* GraphQLへの移行
+  * [GraphQL - FastAPI](https://fastapi.tiangolo.com/advanced/graphql/)
+  * FastAPI用GraphQLライブラリを想定 [Strawberry GraphQL](https://strawberry.rocks/)
+  * Pros: パフォーマンス・将来性・ReactJSとの親和性・デバッグ容易性・管理容易性(エンドポイントが1つ)・新規環境での柔軟性と信頼性(2012年開発開始)・勉強
+  * Cons: オレオレ度向上・ユーザー認証標準の欠落・Swagger UI相当のWebインターフェースの欠落
+    * [JWT(JsonWebToken)を使った認証付きGraphQL APIを作る](https://www.aizulab.com/blog/graphql-auth/)
+    * [GraphQLの認証をどこでやるか - Qiita](https://qiita.com/petitviolet/items/62d7e0462f85bed3f39b)
+    * [GraphQLの認証認可、どこでやるのがいいのか？](https://zenn.dev/ynakamura/scraps/7567b47b105bf2)
+    * [GraphQL運営で考えるべきセキュリティ](https://developer.ntt.com/ja/blog/878bdd00-c689-4fde-8473-fa93e8a96ba7)
+    * [IBM/openapi-to-graphql: Translate APIs described by OpenAPI Specifications (OAS) into GraphQL](https://github.com/IBM/openapi-to-graphql)
+    * [GraphQLが注目を集め始めた理由と、Reactとの相性を考える](https://www.utakata.work/entry/20190128/1548685751)
+    * [なぜGraphQLを使うべきではないのか](https://itnews.org/news_contents/why_not_use_graphql)
+    * [Authorization | GraphQL](https://graphql.org/learn/authorization/)
