@@ -33,6 +33,7 @@
       * [json2ts](https://github.com/bcherny/json-schema-to-typescript)
       * [Validators](https://pydantic-docs.helpmanual.io/usage/validators/)
     * [SQLAlchemyとPydantic](https://zenn.dev/que9/scraps/270d0434c475b5)
+    * [Fast APIでTodoリスト](https://zenn.dev/naoya_kuma/articles/788e83666a4034)
 * API設計
   * HTTPメソッド定義 [RFC 2616: Hypertext Transfer Protocol -- HTTP/1.1](https://www.rfc-editor.org/rfc/rfc2616#section-9)
   * CRUD用
