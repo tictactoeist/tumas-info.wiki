@@ -39,7 +39,7 @@
     * Create = POST, Read = GET, Update = PUT, Delete = DELETE
   * オペレーション用
     * Backend内部の処理へアクセスするためのAPIはCRUD用インターフェースを備えていない場合もある
-* GraphQLへの移行
+* GraphQLへの移行を考えつつ実装
   * [GraphQL - FastAPI](https://fastapi.tiangolo.com/advanced/graphql/)
   * FastAPI用GraphQLライブラリを想定 [Strawberry GraphQL](https://strawberry.rocks/)
   * Pros: パフォーマンス・将来性・ReactJSとの親和性・デバッグ容易性・管理容易性(エンドポイントが1つ)・新規環境での柔軟性と信頼性(2012年開発開始)・勉強
