@@ -27,6 +27,8 @@
     * データバリデーション、APIレスポンス構築のため使用
       * (理想)backendコンテナの更新を感知して、Docker-compose上でAPIレスポンスを更新
       * (現実)backend/app/api/*/*pyの更新後に、手作業で scripts/update_api.sh を実行してAPIレスポンスを更新
+        * docker-composeでBackend側でAPI定義を更新してもFrontendのtsファイルを(通常の手順では)更新できないため、手作業の必要あり
+        * GraphQLへの移行で上記の型更新問題を解決できる可能性あり
     * [pydantic-to-typescript](https://github.com/phillipdupuis/pydantic-to-typescript)
       * [json2ts](https://github.com/bcherny/json-schema-to-typescript)
       * [Validators](https://pydantic-docs.helpmanual.io/usage/validators/)
