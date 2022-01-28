@@ -47,6 +47,8 @@
   * FastAPI用GraphQLライブラリを想定 [Strawberry GraphQL](https://strawberry.rocks/)
   * Pros: パフォーマンス・将来性・ReactJSとの親和性・デバッグ容易性・管理容易性(エンドポイントが1つ)・新規環境での柔軟性と信頼性(2012年開発開始)・勉強
   * Cons: オレオレ度向上・ユーザー認証標準の欠落・Swagger UI相当のWebインターフェースの欠落
+    * [How to get user auth info in FastAPI, when using `app.add_route()` for GraphQL?](https://stackoverflow.com/questions/61930695/how-to-get-user-auth-info-in-fastapi-when-using-app-add-route-for-graphql)
+    * [[Python]Fast APIでTodoリストをつくってみた](https://zenn.dev/naoya_kuma/articles/788e83666a4034)
     * [JWT(JsonWebToken)を使った認証付きGraphQL APIを作る](https://www.aizulab.com/blog/graphql-auth/)
     * [GraphQLの認証をどこでやるか - Qiita](https://qiita.com/petitviolet/items/62d7e0462f85bed3f39b)
     * [GraphQLの認証認可、どこでやるのがいいのか？](https://zenn.dev/ynakamura/scraps/7567b47b105bf2)
