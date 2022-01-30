@@ -11,6 +11,12 @@
 * データベース管理
   * Alembic
     * DBマイグレーションおよび更新管理を実施(Docker container構築時に最新状態へ更新)
+    * モデル( ./backend/app/db/models.py )を更新するたびにコマンドが必要
+      & 適宜alembicの設定ファイル( ./backend/app/dbctrl/env.py )へモデルの定義をimportする
+      ```sh
+       $ alembic revision --autogenerate -m "Revision Message"
+       $ alembic upgrade head
+      ``` 
     * [開発の途中ですがAlembicを導入します](https://qiita.com/yasunori/items/7073f96481c5fbba6400)
     * [Extend user model and migrations](https://github.com/fastapi-users/fastapi-users/issues/262)
   * バックアップ
