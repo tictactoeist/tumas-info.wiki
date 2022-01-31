@@ -6,8 +6,14 @@
   * Celery
     * Canvas (Chains, Groups, Chords, Map & Starmap, Chunks) でタスク順序などを決めて、メイン処理から都度呼び出す
       * Flower ( https://localhost:5555/ )でタスクの状態を確認可能
-    * FastAPIとの同居 [CeleryによるPythonベース非同期タスク処理](https://zenn.dev/dhirooka/articles/c8fbc592f89ffc)
-    * Workflow
+    * 設定
+      * FastAPIとの同居 [CeleryによるPythonベース非同期タスク処理](https://zenn.dev/dhirooka/articles/c8fbc592f89ffc)
+      * [【Python】非同期タスクの実行環境+モニタリング環境を作る - Qiita](https://qiita.com/xecus/items/9722b287cc6aee4083ae)
+      * [【Python】ローカル環境でCeleryを動かしてみる](https://djangobrothers.com/blogs/python_celery_local/)
+    * Workflow設計
+      * [django - celery 4.0.0 and Class based task workflow](https://stackoverflow.com/questions/40551478/celery-4-0-0-and-class-based-task-workflow)
+      * [Celeryでワークフローを扱う](https://qiita.com/kaki_k/items/c2166323942b651989cc#celery-4%E3%81%AEclass-base%E3%81%AEtask%E3%81%AE%E6%9B%B8%E3%81%8D%E6%96%B9)
+      * 
 * データベースアクセス
   * SQLAlchemy ORM
     * Docker使用時はPostgreSQLへ接続
