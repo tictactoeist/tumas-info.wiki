@@ -2,6 +2,12 @@
 * 基本的にFastAPIのポリシーに基づいて設計/実装を進める
   * [FastAPI-React](https://github.com/Buuntu/fastapi-react)
   * [CRUD API実装ハンズオン](https://qiita.com/Butterthon/items/a55daa0e7f168fee7ef0)
+* タスクキュー
+  * Celery
+    * Canvas (Chains, Groups, Chords, Map & Starmap, Chunks) でタスク順序などを決めて、メイン処理から都度呼び出す
+      * Flower ( https://localhost:5555/ )でタスクの状態を確認可能
+    * FastAPIとの同居 [CeleryによるPythonベース非同期タスク処理](https://zenn.dev/dhirooka/articles/c8fbc592f89ffc)
+    * Workflow
 * データベースアクセス
   * SQLAlchemy ORM
     * Docker使用時はPostgreSQLへ接続
