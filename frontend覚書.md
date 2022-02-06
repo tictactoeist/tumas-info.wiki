@@ -28,6 +28,9 @@ type Props = {
     * [型をご安全に](https://qiita.com/kamenaris/items/8393c08dde3584d5e6ba)
   * State関連
     * [Using the State Hook](https://reactjs.org/docs/hooks-state.html)
-
+* プロトタイピング
+  * [Storybook](https://tech.stmn.co.jp/entry/2021/05/17/155842)
+  * [Storybookの型が合わない](https://teratail.com/questions/332028)
+  * [storybookを理解する](https://zenn.dev/kyo9bo/articles/bd37f814b33909)
 * Axios
   * [リクエストとレスポンスに型をつける](https://zenn.dev/mkt_engr/articles/axios-req-res-typescript)
