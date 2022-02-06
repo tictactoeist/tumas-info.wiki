@@ -2,6 +2,13 @@
 * 基本的にFastAPIのポリシーに基づいて設計/実装を進める
   * [FastAPI-React](https://github.com/Buuntu/fastapi-react)
   * [CRUD API実装ハンズオン](https://qiita.com/Butterthon/items/a55daa0e7f168fee7ef0)
+* 開発手法
+  * ユニットテスト
+    * [pytest](https://www.m3tech.blog/entry/pytest-summary)
+  * コーディング規約
+    * PEP8ベース [PEP 8](https://www.python.org/dev/peps/pep-0008/) [PEP8-ja](https://pep8-ja.readthedocs.io/ja/latest/)
+    * ローカル変数およびプライベート変数は_をprefixとする
+    * タブは2個スペース
 * タスクキュー
   * Celery
     * Canvas (Chains, Groups, Chords, Map & Starmap, Chunks) でタスク順序などを決めて、メイン処理から都度呼び出す
