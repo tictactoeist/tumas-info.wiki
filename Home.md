@@ -1,4 +1,6 @@
 # backend覚書
+* FAQ
+  * ログイン時にBad Gatewayの際はCookieを消去してリロード
 * 基本的にFastAPIのポリシーに基づいて設計/実装を進める
   * [FastAPI-React](https://github.com/Buuntu/fastapi-react)
   * [CRUD API実装ハンズオン](https://qiita.com/Butterthon/items/a55daa0e7f168fee7ef0)
