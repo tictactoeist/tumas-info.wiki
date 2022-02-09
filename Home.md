@@ -20,7 +20,13 @@
     * Workflow設計
       * [django - celery 4.0.0 and Class based task workflow](https://stackoverflow.com/questions/40551478/celery-4-0-0-and-class-based-task-workflow)
       * [Celeryでワークフローを扱う](https://qiita.com/kaki_k/items/c2166323942b651989cc#celery-4%E3%81%AEclass-base%E3%81%AEtask%E3%81%AE%E6%9B%B8%E3%81%8D%E6%96%B9)
-      * 
+* データベースのモデルとバリデーションの流れ
+  1. model.pyでモデルを定義する
+  1. Alembicでデータベースをマイグレーション
+  1. api/v0/*py でDBアクセスのためのバリデーターとAPIの型を定義する
+  1. update_api.py でfrontendのためのAPIの型を更新する
+  1. システム再起動
+  1. frontendのReactJSからAPIへアクセス、backendのFastAPIでバリデーション後、データベースへアクセス可能となる
 * データベースアクセス
   * SQLAlchemy ORM
     * Docker使用時はPostgreSQLへ接続
