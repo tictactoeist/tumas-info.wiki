@@ -67,6 +67,26 @@
       * [Validators](https://pydantic-docs.helpmanual.io/usage/validators/)
     * [SQLAlchemyとPydantic](https://zenn.dev/que9/scraps/270d0434c475b5)
     * [Fast APIでTodoリスト](https://zenn.dev/naoya_kuma/articles/788e83666a4034)
+  * Request / Response
+     * Requestを受けとる(全てapp/api/v*/*_api.pyで処理)
+        * JSONで受けとる場合(プロフィール更新等のPOST)
+           1. JSONの階層的なデータ構造をそのままPythonへ読み込む
+              * Marshmallow使用 (from marshmallow_sqlalchemy import SQLAlchemyAutoSchema)
+           1. Pythonオブジェクト化する
+           1. 受けとったPythonオブジェクトのTask向けバリデーションを行う
+              * Pydantic使用(from pydantic import BaseModel, ValidationError, validator, Field)
+           1. app/workflow/*_tasks.pyへ渡す
+        * id等を素の文字列で受けとる場合(URL queryなどのGET)
+           1. 受けとったクエリをPythonオブジェクト化する
+              * FastAPIのAPIRouter機能を使用
+           1. 受けとったPythonオブジェクトのTask向けバリデーションを行う
+              * Pydantic使用(from pydantic import BaseModel, ValidationError, validator, Field)
+           1. app/workflow/*_tasks.pyへ渡す
+     * Response
+       1. XXX
+       1. XXX
+       1. XXX
+
 * API設計
   * HTTPメソッド定義 [RFC 2616: Hypertext Transfer Protocol -- HTTP/1.1](https://www.rfc-editor.org/rfc/rfc2616#section-9)
   * CRUD用
