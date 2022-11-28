@@ -36,6 +36,7 @@
   * SQLAlchemy ORM
     * Docker使用時はPostgreSQLへ接続
     * オフライン時/Docker非使用時はSQLiteへ接続
+    * チューニング https://github.com/andersonrocha0/fastApiAndSqlAlchemySyncVsAsync
   * PostgreSQL
     * 他データベースシステム(NoSQL含む)と入替可能としておくポリシー
 * データベース管理
