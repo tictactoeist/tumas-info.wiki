@@ -11,3 +11,18 @@
     * [機械学習に使うデータセットの著作権について](https://qiita.com/rekia/items/907d24d0dd4a2c3dc2b8)
     * [無断でダウンロードしたデータでもAI開発に使える？](https://atmarkit.itmedia.co.jp/ait/articles/1903/27/news013.html)
     * [学習用データセット作成段階の法律問題](https://aidatalaw.sakura.ne.jp/wp/2020/01/01/155/)
+* 必要な画像
+  * 企画立案
+    * 会議室 ソファー デスク 電話 チャット画面 メール画面 メッセージ画面 スマホ操作風景 PC操作風景 テレカン風景
+  * アクション
+    * 喋り ダンス 運転 スポーツ 野外活動 旅行 実験 ペット
+  * ガジェット
+    * カメラ マイク 編集機材 モーションキャプチャ
+* Prompt Engineering
+  * OpenJourney
+    * 画風
+      * カード画風
+        * rule of thirds, ((concept art)), tele-conference, ((media company)), (unreal engine 5)
+      * キャラ画風
+      * 背景画風
+      * ガジェット画風
