@@ -19,10 +19,18 @@
   * ガジェット
     * カメラ マイク 編集機材 モーションキャプチャ
 * Prompt Engineering
+  * https://blogcake.net/aiart-prompt/
   * OpenJourney
     * 画風
       * カード画風
         * rule of thirds, ((concept art)), tele-conference, ((media company)), (unreal engine 5)
       * キャラ画風
+        * 構図
+          * front view, in distance
+          * front view, small
+          * Pos
+            ((commercial photograph)), (color), 1 young(#年代) aged japanese(#人種) woman(#性別), (front view), (small), insanely detailed
+          * Neg
+            (((Picasso))),(((Cubism))),  (((((long body))))), bad anatomy , liquid body, malformed, mutated,anatomical nonsense ,bad proportions, uncoordinated body, unnatural body, disfigured, ugly, gross proportions ,mutation, disfigured, deformed, ((((mutation, poorly drawn)))), dutch angle, ((kimono)), ((dressed)) 
       * 背景画風
       * ガジェット画風
